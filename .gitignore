@@ -3,3 +3,6 @@ dist
 *.local
 .DS_Store
 tsconfig.*.tsbuildinfo
+apps/server/data
+*.db
+*.db-journal
